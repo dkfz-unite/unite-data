@@ -25,7 +25,6 @@ internal class ProteinMapper : IEntityTypeConfiguration<Protein>
               .HasMaxLength(100);
 
         entity.Property(protein => protein.AccessionId)
-              .IsRequired()
               .HasMaxLength(100);
 
         entity.Property(protein => protein.ChromosomeId)

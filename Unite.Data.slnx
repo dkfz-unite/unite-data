@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Unite.Data.Context/Unite.Data.Context.csproj" />
+  <Project Path="Unite.Data/Unite.Data.csproj" />
+  <Properties Name="MonoDevelopProperties">
+    <Property Name="version" Value="1.0.0" />
+  </Properties>
+</Solution>
